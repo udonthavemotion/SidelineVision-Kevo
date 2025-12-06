@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Kevin Jackson</title>
+    <meta name="description"
+        content="Learn about Kevin Jackson (SidelineVisionKevvoo), a sports and lifestyle photographer based in Houma, Louisiana.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Oswald:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-xl);
+            align-items: center;
+            min-height: 60vh;
+        }
+
+        .about-images {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--space-md);
+        }
+
+        .about-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 4px;
+            filter: grayscale(100%);
+            transition: filter 0.3s ease;
+        }
+
+        .about-image:hover {
+            filter: grayscale(0%);
+        }
+
+        .about-text h1 {
+            font-size: 3.5rem;
+            margin-bottom: var(--space-md);
+        }
+
+        .about-text p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+            margin-bottom: var(--space-md);
+            max-width: 500px;
+        }
+
+        @media (max-width: 768px) {
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .about-images {
+                margin-bottom: var(--space-lg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="assets/images/branding/logo-main.png" alt="Sideline Vision" class="logo-icon">
+                SIDELINE<span class="highlight">VISION</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="portfolio.html">Portfolio</a>
+                <a href="about.html" class="active">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container about-grid">
+            <div class="about-images">
+                <img src="assets/images/about/about-1.jpg" alt="Kevin Jackson Shooting" class="about-image">
+                <img src="assets/images/about/about-2.jpg" alt="Kevin Jackson Portrait" class="about-image">
+            </div>
+            <div class="about-text">
+                <h1>BEHIND THE LENS</h1>
+                <p>I'm Kevin Jackson, widely known as SidelineVisionKevvoo. Growing up in Houma, I learned that every
+                    play has a story that happens in a split second.</p>
+                <p>My mission is to freeze those seconds into lifelong memories. Whether it's under the Friday night
+                    lights or a candid senior portrait, I bring a cinematic style to every shoot.</p>
+                <br>
+                <a href="contact.html" class="btn btn-outline">Book a Session</a>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
